@@ -1,0 +1,2 @@
+# astrbot_tts_wecom
+企业微信客服TTS插件，基于AstrBot框架，可以将机器人的回复转换为语音输出
